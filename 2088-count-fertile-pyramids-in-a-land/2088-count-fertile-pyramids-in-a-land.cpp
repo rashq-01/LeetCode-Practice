@@ -19,6 +19,7 @@ public:
     }
     int countPyramids(vector<vector<int>>& grid) {
         vector<vector<int>> cpy = grid;
+        
         reverse(cpy.begin() , cpy.end());
         for(auto& vec : cpy){
             reverse(vec.begin() , vec.end());
