@@ -379,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0918-maximum-sum-circular-subarray](https://github.com/rashq-01/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [0940-distinct-subsequences-ii](https://github.com/rashq-01/LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/rashq-01/LeetCode-Practice/tree/master/1140-stone-game-ii) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1406-stone-game-iii](https://github.com/rashq-01/LeetCode-Practice/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rashq-01/LeetCode-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/rashq-01/LeetCode-Practice/tree/master/1510-stone-game-iv) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1254-number-of-closed-islands](https://github.com/rashq-01/LeetCode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rashq-01/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/rashq-01/LeetCode-Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1462-course-schedule-iv](https://github.com/rashq-01/LeetCode-Practice/tree/master/1462-course-schedule-iv) |
 | [1992-find-all-groups-of-farmland](https://github.com/rashq-01/LeetCode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rashq-01/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -792,6 +794,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/rashq-01/LeetCode-Practice/tree/master/0257-binary-tree-paths) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rashq-01/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rashq-01/LeetCode-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -800,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/rashq-01/LeetCode-Practice/tree/master/0257-binary-tree-paths) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rashq-01/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Interactive
 |  |
@@ -884,4 +888,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rashq-01/LeetCode-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## DP on Trees
+|  |
+| ------- |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/rashq-01/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 <!---LeetCode Topics End-->
