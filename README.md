@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/rashq-01/LeetCode-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/rashq-01/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/rashq-01/LeetCode-Practice/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/rashq-01/LeetCode-Practice/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rashq-01/LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -815,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/rashq-01/LeetCode-Practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/rashq-01/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
