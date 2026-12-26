@@ -674,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/rashq-01/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/rashq-01/LeetCode-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/rashq-01/LeetCode-Practice/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/rashq-01/LeetCode-Practice/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rashq-01/LeetCode-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/rashq-01/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rashq-01/LeetCode-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -687,6 +688,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Monotonic Stack
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/rashq-01/LeetCode-Practice/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rashq-01/LeetCode-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/rashq-01/LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
 ## Segment Tree
@@ -795,6 +797,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/rashq-01/LeetCode-Practice/tree/master/0225-implement-stack-using-queues) |
+| [0901-online-stock-span](https://github.com/rashq-01/LeetCode-Practice/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rashq-01/LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/rashq-01/LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 ## Backtracking
@@ -871,6 +874,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/rashq-01/LeetCode-Practice/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rashq-01/LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 ## Least Common Multiple
 |  |
